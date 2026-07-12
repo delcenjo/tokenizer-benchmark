@@ -1,0 +1,287 @@
+[
+  {
+    "tokenizer": "own-bpe-8k",
+    "vocab_size": 8000,
+    "tokens": 34643,
+    "words": 16341,
+    "bytes": 99967,
+    "fertility_tokens_per_word": 2.12,
+    "bytes_per_token": 2.8856,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 0.003,
+    "speed_mb_s_runs": [
+      0.003,
+      0.003,
+      0.003,
+      0.003,
+      0.003
+    ],
+    "corpus": "en"
+  },
+  {
+    "tokenizer": "cl100k_base",
+    "vocab_size": 100277,
+    "tokens": 22864,
+    "words": 16341,
+    "bytes": 99967,
+    "fertility_tokens_per_word": 1.3992,
+    "bytes_per_token": 4.3722,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 15.775,
+    "speed_mb_s_runs": [
+      15.564,
+      15.706,
+      15.775,
+      15.941,
+      15.977
+    ],
+    "corpus": "en"
+  },
+  {
+    "tokenizer": "o200k_base",
+    "vocab_size": 200019,
+    "tokens": 22633,
+    "words": 16341,
+    "bytes": 99967,
+    "fertility_tokens_per_word": 1.385,
+    "bytes_per_token": 4.4169,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 22.659,
+    "speed_mb_s_runs": [
+      21.942,
+      22.362,
+      22.659,
+      22.872,
+      22.99
+    ],
+    "corpus": "en"
+  },
+  {
+    "tokenizer": "hf-gpt2",
+    "vocab_size": 50257,
+    "tokens": 30237,
+    "words": 16341,
+    "bytes": 99967,
+    "fertility_tokens_per_word": 1.8504,
+    "bytes_per_token": 3.3061,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 2.849,
+    "speed_mb_s_runs": [
+      2.864,
+      2.89,
+      2.849,
+      2.773,
+      2.839
+    ],
+    "corpus": "en"
+  },
+  {
+    "tokenizer": "hf-bert-base-multilingual-cased",
+    "vocab_size": 119547,
+    "tokens": 23487,
+    "words": 16341,
+    "bytes": 99967,
+    "fertility_tokens_per_word": 1.4373,
+    "bytes_per_token": 4.2563,
+    "unk_rate_pct": 3.585,
+    "speed_mb_s_median": 2.875,
+    "speed_mb_s_runs": [
+      2.861,
+      2.883,
+      2.887,
+      2.767,
+      2.875
+    ],
+    "corpus": "en"
+  },
+  {
+    "tokenizer": "own-bpe-8k",
+    "vocab_size": 8000,
+    "tokens": 50155,
+    "words": 17712,
+    "bytes": 99969,
+    "fertility_tokens_per_word": 2.8317,
+    "bytes_per_token": 1.9932,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 0.008,
+    "speed_mb_s_runs": [
+      0.008,
+      0.008,
+      0.008,
+      0.008,
+      0.008
+    ],
+    "corpus": "es"
+  },
+  {
+    "tokenizer": "cl100k_base",
+    "vocab_size": 100277,
+    "tokens": 30628,
+    "words": 17712,
+    "bytes": 99969,
+    "fertility_tokens_per_word": 1.7292,
+    "bytes_per_token": 3.264,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 12.969,
+    "speed_mb_s_runs": [
+      13.09,
+      13.095,
+      12.967,
+      12.912,
+      12.969
+    ],
+    "corpus": "es"
+  },
+  {
+    "tokenizer": "o200k_base",
+    "vocab_size": 200019,
+    "tokens": 27337,
+    "words": 17712,
+    "bytes": 99969,
+    "fertility_tokens_per_word": 1.5434,
+    "bytes_per_token": 3.6569,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 18.505,
+    "speed_mb_s_runs": [
+      18.949,
+      18.505,
+      18.658,
+      16.793,
+      17.615
+    ],
+    "corpus": "es"
+  },
+  {
+    "tokenizer": "hf-gpt2",
+    "vocab_size": 50257,
+    "tokens": 37595,
+    "words": 17712,
+    "bytes": 99969,
+    "fertility_tokens_per_word": 2.1226,
+    "bytes_per_token": 2.6591,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 2.366,
+    "speed_mb_s_runs": [
+      2.337,
+      2.366,
+      2.411,
+      2.348,
+      2.37
+    ],
+    "corpus": "es"
+  },
+  {
+    "tokenizer": "hf-bert-base-multilingual-cased",
+    "vocab_size": 119547,
+    "tokens": 27217,
+    "words": 17712,
+    "bytes": 99969,
+    "fertility_tokens_per_word": 1.5366,
+    "bytes_per_token": 3.673,
+    "unk_rate_pct": 0.4556,
+    "speed_mb_s_median": 2.404,
+    "speed_mb_s_runs": [
+      2.411,
+      2.413,
+      2.272,
+      2.338,
+      2.404
+    ],
+    "corpus": "es"
+  },
+  {
+    "tokenizer": "own-bpe-8k",
+    "vocab_size": 8000,
+    "tokens": 57337,
+    "words": 9610,
+    "bytes": 99973,
+    "fertility_tokens_per_word": 5.9664,
+    "bytes_per_token": 1.7436,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 0.006,
+    "speed_mb_s_runs": [
+      0.006,
+      0.006,
+      0.006,
+      0.006,
+      0.006
+    ],
+    "corpus": "code"
+  },
+  {
+    "tokenizer": "cl100k_base",
+    "vocab_size": 100277,
+    "tokens": 21976,
+    "words": 9610,
+    "bytes": 99973,
+    "fertility_tokens_per_word": 2.2868,
+    "bytes_per_token": 4.5492,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 13.036,
+    "speed_mb_s_runs": [
+      13.164,
+      12.837,
+      12.902,
+      13.077,
+      13.036
+    ],
+    "corpus": "code"
+  },
+  {
+    "tokenizer": "o200k_base",
+    "vocab_size": 200019,
+    "tokens": 22137,
+    "words": 9610,
+    "bytes": 99973,
+    "fertility_tokens_per_word": 2.3035,
+    "bytes_per_token": 4.5161,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 19.533,
+    "speed_mb_s_runs": [
+      19.119,
+      19.446,
+      19.683,
+      19.873,
+      19.533
+    ],
+    "corpus": "code"
+  },
+  {
+    "tokenizer": "hf-gpt2",
+    "vocab_size": 50257,
+    "tokens": 45166,
+    "words": 9610,
+    "bytes": 99973,
+    "fertility_tokens_per_word": 4.6999,
+    "bytes_per_token": 2.2135,
+    "unk_rate_pct": null,
+    "speed_mb_s_median": 2.517,
+    "speed_mb_s_runs": [
+      2.515,
+      2.528,
+      2.512,
+      2.517,
+      2.56
+    ],
+    "corpus": "code"
+  },
+  {
+    "tokenizer": "hf-bert-base-multilingual-cased",
+    "vocab_size": 119547,
+    "tokens": 27416,
+    "words": 9610,
+    "bytes": 99973,
+    "fertility_tokens_per_word": 2.8529,
+    "bytes_per_token": 3.6465,
+    "unk_rate_pct": 0.0146,
+    "speed_mb_s_median": 2.572,
+    "speed_mb_s_runs": [
+      2.572,
+      2.608,
+      2.493,
+      2.598,
+      2.537
+    ],
+    "corpus": "code"
+  }
+]
