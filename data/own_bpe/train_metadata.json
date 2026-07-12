@@ -1,0 +1,9 @@
+{
+  "algorithm": "tokbench.own_bpe.BPETokenizer (vendored, unchanged, from delcenjo/transformer-from-scratch src/chartransformer/tokenizer.py)",
+  "training_corpus": "tiny-shakespeare (English only)",
+  "training_corpus_bytes": 1115394,
+  "target_vocab_size": 8000,
+  "actual_vocab_size": 8000,
+  "merges_learned": 7744,
+  "train_seconds": 825.9
+}
