@@ -148,10 +148,14 @@ def trim_to_bytes(text: str, target_bytes: int) -> str:
 def build_code_corpus(target_bytes: int = CODE_TARGET_BYTES) -> tuple[str, list[str]]:
     """Concatenate top-level stdlib modules, sorted by name, up to a byte budget.
 
-    Deterministic given a Python version: same interpreter always picks the
-    same files in the same order. Files are never split, so the corpus stays
-    valid Python; the manifest of files used is returned alongside the text so
-    a run can be audited even if the interpreter's stdlib changes later.
+    Walks the sorted file list once and greedily takes every file that still
+    fits under ``target_bytes``, skipping (not stopping at) ones that don't --
+    this packs the budget fuller than stopping at the first oversized file
+    would, while staying fully deterministic for a given interpreter: same
+    stdlib version always yields the same files in the same order. Files are
+    never split, so the corpus stays valid Python; the manifest of files used
+    is written out alongside the corpus so a run can be audited even if the
+    interpreter's stdlib changes later.
     """
     stdlib_dir = Path(sysconfig.get_paths()["stdlib"])
     candidates = sorted(
