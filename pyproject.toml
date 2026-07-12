@@ -1,0 +1,40 @@
+[project]
+name = "tokbench"
+version = "0.1.0"
+description = "Reproducible benchmark comparing a from-scratch BPE tokenizer against tiktoken and Hugging Face tokenizers"
+readme = "README.md"
+authors = [
+    { name = "delcenjo", email = "jdelriocenteno@gmail.com" }
+]
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "tiktoken>=0.8",
+    "tokenizers>=0.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "ruff>=0.7",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.28,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+# own_bpe.py is vendored unchanged from transformer-from-scratch (see its
+# module docstring) -- kept byte-identical to the source rather than
+# adapted to this repo's lint rules.
+"src/tokbench/own_bpe.py" = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
