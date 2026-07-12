@@ -1,5 +1,9 @@
 # tokenizer-benchmark
 
+![CI](https://github.com/delcenjo/tokenizer-benchmark/actions/workflows/ci.yml/badge.svg)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 A reproducible benchmark that measures what actually changes between
 tokenizers: fertility, bytes per token, unknown-token rate and encoding
 speed, across English, Spanish and Python source code.
